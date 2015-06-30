@@ -1,6 +1,6 @@
 Así como las piezas de Mecano o Los ladrillos plásticos no constituyen un juego en sí, OsoGordo es una base para crear, modificar, jugar y aprender.
 
-![](http://www.enmanosdenadie.com.ar/mis_imagenes/osogordo/01.png)
+![](http://www.enmanosdenadie.com.ar/wp-content/uploads/2015/06/01.png)
 
 La idea es: un docente y un grupo de alumnos bajan el código, lo analizan, y entre todos deciden los cambios. Luego, en distintos talleres, se crearan las imágenes necesarias con Inkscape, los audios con Audacity y luego se modificará el código para incluir los nuevos accesorios/escenarios al juego.
 
